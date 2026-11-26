@@ -23,8 +23,6 @@ and repeats until you stop it with `Ctrl+C`.
   clear reason instead of looping forever
 - **Input validation** — non-numeric channel IDs / delays are re-asked
   instead of crashing, and a max delay below the min is auto-corrected
-- **Colored, timestamped logs** — banner + `[timestamp] [STATUS]` log
-  lines via colorama / pyfiglet
 
 ## Requirements
 
@@ -151,10 +149,6 @@ messages.txt ──► random non-empty line ──► POST /api/v10/channels/{i
 - **Keep your token private.** Anyone with your token has full access to
   your account. If it ever leaks, change your Discord password
   immediately (that resets the token).
-
-## Author
-
-GitHub: [@wxyz47](https://github.com/wxyz47)
 
 ## License
 
