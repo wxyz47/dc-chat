@@ -1,0 +1,14 @@
+# Secrets — never commit these
+token.txt
+.env
+
+# User data — create your own from messages.example.txt
+messages.txt
+
+# Python environments and caches
+venv/
+__pycache__/
+*.pyc
+
+# Logs
+*.log
